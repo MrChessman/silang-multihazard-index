@@ -520,7 +520,7 @@ st.markdown("""
     </div>
     <div class="masthead-meta">
         RESOLUTION: ~220M GRID (2,855 ZONES)<br>
-        CLASSIFIER: BALANCED RANDOM FOREST
+        CLASSIFIER: RANDOM FOREST (BALANCED WEIGHTS)
     </div>
 </div>
 
@@ -536,14 +536,14 @@ st.markdown("""
         <div class="tele-sub">769 flood or landslide zones</div>
     </div>
     <div class="tele-cell">
-        <div class="tele-label">Model Accuracy</div>
+        <div class="tele-label">Training Accuracy</div>
         <div class="tele-num">86.7%</div>
-        <div class="tele-sub">Cross-validated spatial fit</div>
+        <div class="tele-sub">Spatial CV: 51.5%</div>
     </div>
     <div class="tele-cell">
         <div class="tele-label">High-Risk Recall</div>
         <div class="tele-num" style="color:#1F6E58;">100.0%</div>
-        <div class="tele-sub">120 of 120 hotspots detected</div>
+        <div class="tele-sub">120 of 120 (training data)</div>
     </div>
 </div>
 """, unsafe_allow_html=True)
@@ -552,7 +552,7 @@ st.markdown("""
 sectors = {
     "Biga · Northern Safe Zone": (14.255459, 120.975426),
     "Inchican · Eastern Plateau": (14.235459, 121.035426),
-    "Tartaria · Moderate Flood Zone": (14.185459, 121.005426),
+    "Tartaria · Moderate Landslide Zone": (14.185459, 121.005426),
     "Lalaan · Southern Upland Slope": (14.155459, 120.955426),
     "Luksuhin · Western Corridor": (14.215459, 120.937426),
     "NW Sector · High-Risk Hotspot": (14.239459, 120.929425),
